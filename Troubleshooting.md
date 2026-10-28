@@ -1,0 +1,19 @@
+# Troubleshooting
+
+| Problem | What to do |
+|---|---|
+| **No sound** | Is the audio started (Setup window)? Are the right input and output pairs or devices chosen? Do the In bars move? If In moves and Out does not, check the output route and the amplifier. |
+| **"Open driver" fails** | Another program (DJ software) may hold the ASIO driver. Close it or use another interface. |
+| **A device shows "(not found)"** | The saved device is not connected, or it was chosen under another API. Choose it again. |
+| **Dropouts, crackles** | Look at Health: late periods? Raise the buffer size, close heavy programs, set Windows' power plan to high performance, use fewer density bands. |
+| **The volume keys do nothing** | Switch on "The outputs follow the Windows volume" in the Setup window. |
+| **The sound pumps or breathes** | Lower the density amount or the compressor ratio, lengthen their release, or choose a gentler loudness preset. |
+| **A soft intro takes too long to come up** | Shorten *Quiet wait* and *Release* on the Leveller tab. |
+| **Quiet passages come up too much** | Lower the leveller's range or speed. |
+| **Everything sounds too dull / too sharp** | Try another [[colour|Colours]] (Bright, Warm), or lower the exciter / de-esser. |
+| **SmartScreen warns about the setup** | The setup is not signed: *More info*, then *Run anyway*. Check the download against the release's `.sha256` file if you like. |
+| **The DJ software does not list the plug-in** | Was *Plug-in for DJ software* chosen in the setup, for all users? Is `C:\Program Files\Common Files\VST3\DJAP\DJAP.vst3` there? Rescan the plug-ins and restart the DJ software; it must be 64-bit. |
+| **The update failed** | The Setup window says why; `%TEMP%\DJAP-update\setup.log` has the setup's log. The setup can always be downloaded and run by hand. |
+| **DJAP closed unexpectedly** | Start `DJAP.exe --diag report.txt` from a command prompt; when it happens again, the file helps to find the cause - attach it to an [issue](https://github.com/hghaken/DJAP/issues). |
+
+More in the [user manual, chapter 14](https://github.com/hghaken/DJAP/blob/main/docs/manual.md).

@@ -1,0 +1,44 @@
+# Loudness presets
+
+A loudness preset holds the target loudness and every value of every stage. Choose one per deck in the main window;
+**Edit...** opens the loudness window with a tab per stage, a slider, value, reset button and explanation per value,
+and *Save as*, *Rename*, *Delete* and *Reset*.
+
+![The loudness window](https://raw.githubusercontent.com/hghaken/DJAP/main/docs/images/preset.jpg)
+
+## The shipped loudness presets
+
+| Loudness preset | Output | Character |
+|---|---|---|
+| **DAB+** | -23 LUFS | Digital radio the EBU R 128 way: the music keeps its dynamics. Quiet next to the others: turn the amplifier up. |
+| **Gentle** | -18 LUFS | Easy listening: songs brought to one loudness slowly and gently, most of the dynamics stay. |
+| **Light** | -16 LUFS | A little more even and present than Gentle, still natural. |
+| **Web Stream** | -16 LUFS | Internet radio, podcasts, MP3 / AAC: like Light without clipping, ceiling -2 dBTP. |
+| **Medium** | -14 LUFS | The usual loudness of streaming services: even and full without sounding squashed. A good start. |
+| **FM Station** | about -13 LUFS | The sound of an FM station: fast, dense, full low end, hard clipping, highs held down. |
+| **Loud** | -12 LUFS | Dense and punchy: for parties and noisy rooms. |
+| **Very Loud** | -10 LUFS | Close to modern club masters: very dense and loud, little dynamics left. |
+
+All have a limiter ceiling of -1.0 dBTP except Web Stream (-2.0 dBTP). In the lists they appear from the quietest to
+the loudest.
+
+## The stages
+
+| Stage | What it does |
+|---|---|
+| **Leveller** | Slow automatic gain that brings each song to the target; holds during fades, breakdowns and pauses. |
+| **Compressor** | Wide-band, soft knee, threshold relative to the target: evens out the loud parts. |
+| **Density** | Multiband (1-7 bands): each band compared with its own recent level. |
+| **Bass enhancer, exciter, de-esser, stereo width** | Optional colour stages. |
+| **Soft clipper** | Rounds off the highest peaks before the limiter (oversampled). |
+| **Limiter** | Look-ahead true-peak limiter: the output never passes the ceiling. |
+
+The [technical manual](https://github.com/hghaken/DJAP/blob/main/docs/technical.md) explains each stage, with formulas
+and measurements; the [user manual, chapter 6](https://github.com/hghaken/DJAP/blob/main/docs/manual.md) lists every
+value.
+
+## Tips
+
+- Start with **Medium**; go to **Gentle** for background music, **Loud** or **Very Loud** for loud rooms.
+- **Pumping or breathing?** Lower the density amount or the compressor ratio, or choose a gentler preset.
+- **Limiter working hard all the time?** Lower the input gain, the clipper drive or the target.
