@@ -39,4 +39,6 @@ The plug-in tells the DJ software its delay (the look-ahead, 1.5 ms by default),
   program the plug-in has the shipped ones. Program and plug-ins share your own presets and never overwrite each
   other's.
 - Every value is a parameter the DJ software can show and automate.
-- A project stores the values themselves, so it sounds the same on a computer without that preset.
+- A project stores the values themselves, so it sounds the same on a computer without that preset. When its preset
+  was changed since (in the program or another plug-in), the project follows that change when it is loaded again;
+  what was changed in the project itself (a bass slider, automation) stays.
