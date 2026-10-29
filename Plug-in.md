@@ -26,6 +26,11 @@ The plug-in tells the DJ software its delay (the look-ahead, 1.5 ms by default),
   loudness and gains of the last 60 s, the scope and the goniometer.
 - **Loudness** and **Colour**, each with **Edit...**: the same loudness and colour windows as the program.
 - The four **bass sliders** and the **meter panel** (LED bars, the gain of each stage, the spectrum).
+- A click on the **spectrum** opens the big spectrum window, as in the program: the bass sliders, the colour's points
+  and the density band handles to drag. It changes the plug-in's own values (the project keeps them; the presets in
+  the lists stay as they are).
+- **Right-click** anywhere on the window: **Setup...** (look-ahead, oversampling, Show tooltips and the update check -
+  the last two shared with the program) and **About DJAP...**. The DJ software chooses the plug-in's audio devices.
 
 ## Presets and projects
 
