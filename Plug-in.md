@@ -17,7 +17,9 @@ The plug-in tells the DJ software its delay (the look-ahead, 1.5 ms by default),
 
 ## The window
 
-- **Oversampling**, **Look-ahead**, **Bypass** and **About** (version, licences, update check).
+- **Oversampling**, **Look-ahead**, **Graphs**, **Bypass** and **About** (version, licences, update check).
+- **Graphs** opens the analysis window for this channel: the signal chain step by step, the compressor's curve,
+  loudness and gains of the last 60 s, the scope and the goniometer.
 - **Loudness** and **Colour**, each with **Edit...**: the same loudness and colour windows as the program.
 - The four **bass sliders** and the **meter panel** (LED bars, the gain of each stage, the spectrum).
 
