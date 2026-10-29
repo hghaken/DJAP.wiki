@@ -12,7 +12,7 @@
 | **Quiet passages come up too much** | Lower the leveller's range or speed. |
 | **Everything sounds too dull / too sharp** | Try another [[colour|Colours]] (Bright, Warm), or lower the exciter / de-esser. |
 | **SmartScreen warns about the setup** | The setup is not signed: *More info*, then *Run anyway*. Check the download against the release's `.sha256` file if you like. |
-| **The DJ software does not list the plug-in** | Was *Plug-in for DJ software* chosen in the setup, for all users? Is `C:\Program Files\Common Files\VST3\DJAP\DJAP.vst3` there? Rescan the plug-ins and restart the DJ software; it must be 64-bit. |
+| **The DJ software does not list the plug-in** | Was *VST® plug-in for DJ software* chosen in the setup, for all users? Is `C:\Program Files\Common Files\VST3\DJAP\DJAP.vst3` there? Rescan the plug-ins and restart the DJ software; it must be 64-bit. |
 | **The update failed** | The Setup window says why; `%TEMP%\DJAP-update\setup.log` has the setup's log. The setup can always be downloaded and run by hand. |
 | **DJAP closed unexpectedly** | Start `DJAP.exe --diag report.txt` from a command prompt; when it happens again, the file helps to find the cause - attach it to an [issue](https://github.com/hghaken/DJAP/issues). |
 

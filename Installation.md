@@ -19,7 +19,7 @@ No other software is needed: the programs carry their own runtime.
 3. The setup checks the computer first: the Windows components DJAP uses, Media Foundation (missing on the "N"
    editions of Windows - only the command-line program needs it), a virtual audio cable, and the ASIO drivers it
    finds. It shows what it found before installing.
-4. **Select Components:** *DJAP* (the program) and the *Plug-in for DJ software*. Both are chosen by default.
+4. **Select Components:** *DJAP* (the program) and the *VST® plug-in for DJ software*. Both are chosen by default.
 5. Options: a desktop shortcut, and *Start DJAP in the notification area when Windows starts* (can be changed later).
 
 DJAP is installed in `C:\Program Files\DJAP`, the plug-in in `C:\Program Files\Common Files\VST3\DJAP\`.

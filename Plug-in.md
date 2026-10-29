@@ -8,7 +8,7 @@ audio interface; DJAP only processes what passes through it.
 
 ## Installing and finding it
 
-1. Choose *Plug-in for DJ software* on the setup's *Select Components* page (an installation for all users). It goes
+1. Choose *VST® plug-in for DJ software* on the setup's *Select Components* page (an installation for all users). It goes
    into `C:\Program Files\Common Files\VST3\DJAP\DJAP.vst3`.
 2. Let the DJ software scan its plug-ins again and restart it. The DJ software must be 64-bit.
 3. Put one plug-in on each deck (as an effect of that deck or channel), or one on the master.
