@@ -41,5 +41,5 @@ The plug-in tells the DJ software its delay (the look-ahead, 1.5 ms by default),
 - Every value is a parameter the DJ software can show and automate.
 - A project stores the values themselves, so it sounds the same on a computer without that preset. When its preset
   was changed since (in the program or another plug-in), the project follows that change when it is loaded again;
-  while the preset is unchanged, what was changed in the project itself (a bass slider, automation) stays. In a set
-  saved with a version before 0.1.253, choose the deck's loudness preset once again in the plug-in's list.
+  while the preset is unchanged, what was changed in the project itself (a bass slider, automation) stays. A set
+  saved with a version before 0.1.253 takes its preset's values once when it is opened.
