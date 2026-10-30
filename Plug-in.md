@@ -43,3 +43,6 @@ The plug-in tells the DJ software its delay (the look-ahead, 1.5 ms by default),
   was changed since (in the program or another plug-in), the project follows that change when it is loaded again;
   while the preset is unchanged, what was changed in the project itself (a bass slider, automation) stays. A set
   saved with a version before 0.1.253 takes its preset's values once when it is opened.
+- Each plug-in remembers its own loudness preset, colour, look-ahead, oversampling and Mono (the first one open,
+  deck 1, and the second, deck 2), also in DJ software that keeps nothing of a plug-in between sessions. Its main
+  window opens where it was last.
