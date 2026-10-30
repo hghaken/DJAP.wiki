@@ -29,8 +29,9 @@ The plug-in tells the DJ software its delay (the look-ahead, 1.5 ms by default),
 - A click on the **spectrum** opens the big spectrum window, as in the program: the four bass sliders, the colour's points
   and the density band handles to drag. It changes the plug-in's own values (the project keeps them; the presets in
   the lists stay as they are).
-- **Right-click** anywhere on the window: **Setup...** (look-ahead, oversampling, **Mono**, Show tooltips and the update check -
-  the last two shared with the program) and **About DJAP...** (version, licences, update check). The DJ software
+- **Right-click** anywhere on the window: **Setup...** (look-ahead, oversampling, **Mono**, **Deck 1 and deck 2 keep the same
+  settings** - deck 1 leads, a change in either plug-in sets both, Bypass stays each deck's own - Show tooltips and the
+  update check - the last two shared with the program) and **About DJAP...** (version, licences, update check). The DJ software
   chooses the plug-in's audio devices.
 
 ## Presets and projects
