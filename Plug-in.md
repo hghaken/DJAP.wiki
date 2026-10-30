@@ -19,7 +19,7 @@ The plug-in tells the DJ software its delay (the look-ahead, 1.5 ms by default),
 
 ## The window
 
-- **DJAP** and the version (a newer version is named there; a click opens About), **Graphs** and **Bypass**.
+- **DJAP** and the version (a newer version is named there; right-click for About DJAP), **Graphs** and **Bypass**.
 - **Bypass Off** (green): the channel is processed; **Bypass On** (red): the input goes out unchanged, delayed by
   the look-ahead.
 - **Graphs** opens the analysis window for this channel: the signal chain step by step, the compressor's curve,
@@ -45,4 +45,4 @@ The plug-in tells the DJ software its delay (the look-ahead, 1.5 ms by default),
   saved with a version before 0.1.253 takes its preset's values once when it is opened.
 - Each plug-in remembers its own loudness preset, colour, look-ahead, oversampling and Mono (the first one open,
   deck 1, and the second, deck 2), also in DJ software that keeps nothing of a plug-in between sessions. Its main
-  window opens where it was last.
+  window opens where it was last, each plug-in at its own place.
