@@ -29,7 +29,7 @@ the loudest.
 | **Leveller** | Slow automatic gain that brings each song to the target; holds during fades, breakdowns and pauses. |
 | **Noise** | Noise reduction (off in every shipped preset): hiss, hum and rumble turned down in pauses and quiet passages, in 4 bands with adjustable splits (or 1); music above its threshold passes untouched. |
 | **Compressor** | Wide-band, soft knee, threshold relative to the target: evens out the loud parts. |
-| **Density** | Multiband (1-7 bands): each band compared with its own recent level. |
+| **MB Compressor** | Multiband (1-7 bands): each band compared with its own recent level. |
 | **Bass enhancer, exciter, de-esser, stereo width** | Optional stages that shape the sound. |
 | **Soft clipper** | Rounds off the highest peaks before the limiter (oversampled). |
 | **Limiter** | Look-ahead true-peak limiter: the output never passes the ceiling. |
@@ -41,7 +41,7 @@ value.
 ## Tips
 
 - Start with **Medium**; go to **Gentle** for background music, **Loud** or **Very Loud** for loud rooms.
-- **Pumping or breathing?** Lower the density amount or the compressor ratio, or choose a gentler preset.
+- **Pumping or breathing?** Lower the MB Compressor amount or the compressor ratio, or choose a gentler preset.
 - **Limiter working hard all the time?** Lower the input gain, the clipper drive or the target.
 - **Hiss or hum in an old recording?** Switch on the **Noise** tab's noise reduction and raise its threshold until the
   meter panel's Noise row fills in the pauses but not while the music plays.

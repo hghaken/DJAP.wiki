@@ -8,7 +8,7 @@ live, and every loudness preset has a target in LUFS.
 **Is it the same as a limiter or a normaliser?**
 No. A normaliser changes the gain of a whole file; a limiter only catches peaks. DJAP's leveller follows the music
 while it plays and brings each song to the target, slowly enough not to pump, and holds during fades and breaks. The
-compressor, density and limiter after it make the sound even and keep it under the ceiling.
+compressor, MB Compressor and limiter after it make the sound even and keep it under the ceiling.
 
 **How much delay does it add?**
 Only the limiter's look-ahead: 1.5 ms by default (0, 1.5, 2, 3 or 5 ms). No other stage looks ahead; the filters are

@@ -12,7 +12,7 @@ on every deck to the same loudness, with only 1.5 ms of delay.
 - **Two independent decks** (deck A and deck B), each with its own processing chain, loudness preset and EQ - or
   one channel for Windows' own sound.
 - **Every song at the same loudness**, measured the broadcast way (ITU-R BS.1770 / EBU R 128, in LUFS).
-- **The chain per deck:** leveller, noise reduction, compressor, multiband density, bass enhancer, exciter, de-esser, stereo width,
+- **The chain per deck:** leveller, noise reduction, compressor, MB Compressor, bass enhancer, exciter, de-esser, stereo width,
   soft clipper and a look-ahead true-peak limiter - every value adjustable, each with a short explanation.
 - **Eight loudness presets**, from DAB+ (-23 LUFS) and Gentle (-18) to Very Loud (-10), and your own.
 - **An EQ per deck:** bass, low-mid, presence, treble, auto tone, sub bass and contour. The loudness stays the same.

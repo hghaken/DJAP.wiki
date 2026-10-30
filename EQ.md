@@ -22,7 +22,7 @@ leveller keeps the loudness on target, so an EQ changes the balance, not the vol
 ## Changing an EQ
 
 - **The spectrum window** (click the spectrum in the main window): the EQ as a curve with a point per tone
-  section - drag a point to change its frequency and gain, double-click to reset. The density bands can be dragged
+  section - drag a point to change its frequency and gain, double-click to reset. The MB Compressor bands can be dragged
   there too.
 - **The EQ window** (*Edit...* beside the EQ): every value with a slider, *Save as*, *Rename*, *Delete*,
   *Reset*.

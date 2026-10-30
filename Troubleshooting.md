@@ -5,9 +5,9 @@
 | **No sound** | Is the audio started (Setup window)? Are the right input and output pairs or devices chosen? Do the In bars move? If In moves and Out does not, check the output route and the amplifier. |
 | **"Open driver" fails** | Another program (DJ software) may hold the ASIO driver. Close it or use another interface. |
 | **A device shows "(not found)"** | The saved device is not connected, or it was chosen under another API. Choose it again. |
-| **Dropouts, crackles** | Look at Health: late periods? Raise the buffer size, close heavy programs, set Windows' power plan to high performance, use fewer density bands. |
+| **Dropouts, crackles** | Look at Health: late periods? Raise the buffer size, close heavy programs, set Windows' power plan to high performance, use fewer MB Compressor bands. |
 | **The volume keys do nothing** | Switch on "The outputs follow the Windows volume" in the Setup window. |
-| **The sound pumps or breathes** | Lower the density amount or the compressor ratio, lengthen their release, or choose a gentler loudness preset. |
+| **The sound pumps or breathes** | Lower the MB Compressor amount or the compressor ratio, lengthen their release, or choose a gentler loudness preset. |
 | **A soft intro takes too long to come up** | Shorten *Quiet wait* and *Release* on the Leveller tab. |
 | **Quiet passages come up too much** | Lower the leveller's range or speed. |
 | **Everything sounds too dull / too sharp** | Try another [[EQ]] (Bright, Warm), or lower the exciter / de-esser. |
