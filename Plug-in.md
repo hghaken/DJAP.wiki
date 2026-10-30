@@ -19,10 +19,10 @@ The plug-in tells the DJ software its delay (the look-ahead, 1.5 ms by default),
 
 ## The window
 
-- **DJAP** and the version (a newer version is named there; right-click for About DJAP), **Graphs** and **Bypass**.
+- **DJAP** and the version (a newer version is named there; right-click for About DJAP), **Analysis** and **Bypass**.
 - **Bypass Off** (green): the channel is processed; **Bypass On** (red): the input goes out unchanged, delayed by
   the look-ahead.
-- **Graphs** opens the analysis window for this channel: the signal chain step by step, the compressor's curve,
+- **Analysis** opens the analysis window for this channel: the signal chain step by step, the compressor's curve,
   loudness and gains of the last 60 s, the scope and the goniometer.
 - **Loudness** and **Colour**, each with **Edit...**: the same loudness and colour windows as the program.
 - The **meter panel** (LED bars, the gain of each stage, the spectrum).
