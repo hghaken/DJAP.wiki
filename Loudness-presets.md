@@ -30,7 +30,7 @@ the loudest.
 | **Noise** | Noise reduction (off in every shipped preset): hiss, hum and rumble turned down in pauses and quiet passages, in 4 bands with adjustable splits (or 1); music above its threshold passes untouched. |
 | **Compressor** | Wide-band, soft knee, threshold relative to the target: evens out the loud parts. |
 | **Density** | Multiband (1-7 bands): each band compared with its own recent level. |
-| **Bass enhancer, exciter, de-esser, stereo width** | Optional colour stages. |
+| **Bass enhancer, exciter, de-esser, stereo width** | Optional stages that shape the sound. |
 | **Soft clipper** | Rounds off the highest peaks before the limiter (oversampled). |
 | **Limiter** | Look-ahead true-peak limiter: the output never passes the ceiling. |
 

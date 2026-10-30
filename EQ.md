@@ -1,13 +1,13 @@
-# Colours
+# EQ
 
-Besides its loudness preset each deck has a **colour**: the tone of the music, kept apart from its loudness. The
-leveller keeps the loudness on target, so a colour changes the balance, not the volume.
+Besides its loudness preset each deck has an **EQ**: the tone of the music, kept apart from its loudness. The
+leveller keeps the loudness on target, so an EQ changes the balance, not the volume.
 
-![The spectrum window with the colour as an EQ curve](https://raw.githubusercontent.com/hghaken/DJAP/main/docs/images/spectrum.jpg)
+![The spectrum window with the EQ as a curve](https://raw.githubusercontent.com/hghaken/DJAP/main/docs/images/spectrum.jpg)
 
-## The shipped colours
+## The shipped EQs
 
-| Colour | Values | Use |
+| EQ | Values | Use |
 |---|---|---|
 | **Neutral** | everything off | The tone as it is. |
 | **Warm** | bass +3, low-mid -1, treble -1.5 dB | Fuller and softer; bright or thin mixes, long listening. |
@@ -19,12 +19,12 @@ leveller keeps the loudness on target, so a colour changes the balance, not the 
 | **Auto** | auto tone 100 % | Each song pulled towards a well-balanced production. |
 | **Quiet** | contour 60 % | Listening at a low volume: deep bass and highs added. |
 
-## Changing a colour
+## Changing an EQ
 
-- **The spectrum window** (click the spectrum in the main window): the colour as an EQ curve with a point per tone
+- **The spectrum window** (click the spectrum in the main window): the EQ as a curve with a point per tone
   section - drag a point to change its frequency and gain, double-click to reset. The density bands can be dragged
   there too.
-- **The colour window** (*Edit...* beside the colour): every value with a slider, *Save as*, *Rename*, *Delete*,
+- **The EQ window** (*Edit...* beside the EQ): every value with a slider, *Save as*, *Rename*, *Delete*,
   *Reset*.
 - **The bass sliders:** bass level, enhancer, width and frequency.
 

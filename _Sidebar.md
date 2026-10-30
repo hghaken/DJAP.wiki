@@ -6,7 +6,7 @@
 - [[Windows sound]]
 - [[Plug-in]]
 - [[Loudness presets]]
-- [[Colours]]
+- [[EQ]]
 - [[Troubleshooting]]
 - [[FAQ]]
 

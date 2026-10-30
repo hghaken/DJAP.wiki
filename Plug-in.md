@@ -1,7 +1,7 @@
 # Plug-in for DJ software
 
 The plug-in brings DJAP's processing into DJ software (or any program that loads VST®3 plug-ins): one deck per plug-in,
-stereo in and stereo out, with the same chain, loudness presets and colours as the program. The DJ software keeps the
+stereo in and stereo out, with the same chain, loudness presets and EQs as the program. The DJ software keeps the
 audio interface; DJAP only processes what passes through it.
 
 ![The plug-in's window](https://raw.githubusercontent.com/hghaken/DJAP/main/docs/images/plugin.jpg)
@@ -24,9 +24,9 @@ The plug-in tells the DJ software its delay (the look-ahead, 1.5 ms by default),
   the look-ahead.
 - **Analysis** opens the analysis window for this channel: the signal chain step by step, the compressor's curve,
   loudness and gains of the last 60 s, the scope and the goniometer.
-- **Loudness** and **Colour**, each with **Edit...**: the same loudness and colour windows as the program.
+- **Loudness** and **EQ**, each with **Edit...**: the same loudness and EQ windows as the program.
 - The **meter panel** (LED bars, the gain of each stage, the spectrum).
-- A click on the **spectrum** opens the big spectrum window, as in the program: the four bass sliders, the colour's points
+- A click on the **spectrum** opens the big spectrum window, as in the program: the four bass sliders, the EQ's points
   and the density band handles to drag. It changes the plug-in's own values (the project keeps them; the presets in
   the lists stay as they are).
 - **Right-click** anywhere on the window: **Setup...** (look-ahead, oversampling, **Mono**, **Deck 1 and deck 2 keep the same
@@ -36,7 +36,7 @@ The plug-in tells the DJ software its delay (the look-ahead, 1.5 ms by default),
 
 ## Presets and projects
 
-- The loudness preset and colour lists come from the program's settings file (`%APPDATA%\DJAP\DJAP.ini`); without the
+- The loudness preset and EQ lists come from the program's settings file (`%APPDATA%\DJAP\DJAP.ini`); without the
   program the plug-in has the shipped ones. Program and plug-ins share your own presets and never overwrite each
   other's.
 - Every value is a parameter the DJ software can show and automate.
@@ -44,6 +44,6 @@ The plug-in tells the DJ software its delay (the look-ahead, 1.5 ms by default),
   was changed since (in the program or another plug-in), the project follows that change when it is loaded again;
   while the preset is unchanged, what was changed in the project itself (a bass slider, automation) stays. A set
   saved with a version before 0.1.253 takes its preset's values once when it is opened.
-- Each plug-in remembers its own loudness preset, colour, look-ahead, oversampling and Mono (the first one open,
+- Each plug-in remembers its own loudness preset, EQ, look-ahead, oversampling and Mono (the first one open,
   deck 1, and the second, deck 2), also in DJ software that keeps nothing of a plug-in between sessions. Its main
   window opens where it was last, each plug-in at its own place.

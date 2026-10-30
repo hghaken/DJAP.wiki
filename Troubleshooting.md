@@ -10,7 +10,7 @@
 | **The sound pumps or breathes** | Lower the density amount or the compressor ratio, lengthen their release, or choose a gentler loudness preset. |
 | **A soft intro takes too long to come up** | Shorten *Quiet wait* and *Release* on the Leveller tab. |
 | **Quiet passages come up too much** | Lower the leveller's range or speed. |
-| **Everything sounds too dull / too sharp** | Try another [[colour|Colours]] (Bright, Warm), or lower the exciter / de-esser. |
+| **Everything sounds too dull / too sharp** | Try another [[EQ]] (Bright, Warm), or lower the exciter / de-esser. |
 | **SmartScreen warns about the setup** | The setup is not signed: *More info*, then *Run anyway*. Check the download against the release's `.sha256` file if you like. |
 | **The DJ software does not list the plug-in** | Was *VST® plug-in for DJ software* chosen in the setup, for all users? Is `C:\Program Files\Common Files\VST3\DJAP\DJAP.vst3` there? Rescan the plug-ins and restart the DJ software; it must be 64-bit. |
 | **The update failed** | The Setup window says why; `%TEMP%\DJAP-update\setup.log` has the setup's log. The setup can always be downloaded and run by hand. |

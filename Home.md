@@ -9,13 +9,13 @@ on every deck to the same loudness, with only 1.5 ms of delay.
 
 ## What it does
 
-- **Two independent decks** (deck A and deck B), each with its own processing chain, loudness preset and colour - or
+- **Two independent decks** (deck A and deck B), each with its own processing chain, loudness preset and EQ - or
   one channel for Windows' own sound.
 - **Every song at the same loudness**, measured the broadcast way (ITU-R BS.1770 / EBU R 128, in LUFS).
 - **The chain per deck:** leveller, noise reduction, compressor, multiband density, bass enhancer, exciter, de-esser, stereo width,
   soft clipper and a look-ahead true-peak limiter - every value adjustable, each with a short explanation.
 - **Eight loudness presets**, from DAB+ (-23 LUFS) and Gentle (-18) to Very Loud (-10), and your own.
-- **A colour per deck:** bass, low-mid, presence, treble, auto tone, sub bass and contour. The loudness stays the same.
+- **An EQ per deck:** bass, low-mid, presence, treble, auto tone, sub bass and contour. The loudness stays the same.
 - **Low latency:** only the limiter's look-ahead adds delay (1.5 ms by default).
 - **ASIO®, WASAPI, DirectSound or MME**, with latency and real-time health in view.
 - **A plug-in for DJ software:** one deck per plug-in, the same sound and presets.
@@ -29,7 +29,7 @@ on every deck to the same loudness, with only 1.5 ms of delay.
 2. [[DJ set-up]] - two decks through an ASIO interface
 3. [[Windows sound]] - one channel for everything Windows plays, through a virtual audio cable
 4. [[Plug-in]] - inside your DJ software
-5. [[Loudness presets]] and [[Colours]] - choosing and changing the sound
+5. [[Loudness presets]] and [[EQ]] - choosing and changing the sound
 6. [[Troubleshooting]] and [[FAQ]]
 
 ## Downloads and manuals

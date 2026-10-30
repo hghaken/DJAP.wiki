@@ -19,7 +19,7 @@ different output pairs.
 3. **Deck A** and **Deck B**: their input and output pairs.
 4. **Sample rate** (the music's: 44.1 or 48 kHz) and **buffer size** (the driver's preferred one is a good start).
 5. **Start audio.** The In and Out bars of both decks move.
-6. Choose a [[loudness preset|Loudness presets]] and a [[colour|Colours]] per deck in the main window.
+6. Choose a [[loudness preset|Loudness presets]] and a [[EQ]] per deck in the main window.
 
 ## Where to take the deck signals from
 
