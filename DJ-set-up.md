@@ -41,5 +41,6 @@ software instead.
 
 Only the limiter's look-ahead adds delay (1.5 ms by default; 0, 1.5, 2, 3 or 5 ms). The **Health** window
 (right-click the main window, *Health...*) shows the total latency, how heavy the periods are, and any late periods
-(dropouts), with line graphs of the last hour. If there are late periods: raise
+(dropouts), with line graphs of the last hour - among them *Timing*: how late the audio's periods began and
+how fast Windows wakes a waiting thread (a latency monitor; high values point at a driver holding the processor). If there are late periods: raise
 the buffer size, close heavy programs, or set Windows' power plan to high performance.
