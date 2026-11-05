@@ -30,7 +30,7 @@ At the first start the **Setup window** opens: choose two decks or one channel, 
 channel pairs, and press **Start audio**. DJAP always asks before it opens an ASIO driver.
 
 DJAP lives in the **notification area** (system tray): closing the window hides it there while the audio goes on.
-Right-click the icon or the main window for *Setup...*, *About DJAP...* and *Shutdown*.
+Right-click the icon or the main window for *Setup...*, *Health...*, *About DJAP...* and *Shutdown*.
 
 ## Updates
 
