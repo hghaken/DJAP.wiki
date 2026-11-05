@@ -7,7 +7,8 @@ at the same loudness. It takes the sound from a **virtual audio cable** and send
 
 1. Install a virtual audio cable such as **VAC** (Virtual Audio Cable®; the free Lite version is enough). It adds a
    playback device (*Line 1*) and a recording device of the same name connected to it.
-2. In Windows' sound settings make the cable's playback device the **default playback device**. All Windows sound now
+2. In Windows' sound settings (the **Sound settings** button in DJAP's Setup window opens them) make the cable's
+   playback device the **default playback device**. All Windows sound now
    goes into the cable.
 3. In DJAP's Setup window choose **Processing: One channel**, **Audio API: WASAPI**, as **Input** the cable's recording
    device and as **Output** your speakers or headphones.
