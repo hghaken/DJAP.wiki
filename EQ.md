@@ -23,7 +23,7 @@ leveller keeps the loudness on target, so an EQ changes the balance, not the vol
 
 - **The spectrum window** (click the spectrum in the main window): the EQ as a curve with a point per tone
   section - drag a point to change its frequency and gain, double-click to reset. The MB Compressor bands can be dragged
-  there too.
+  there too. Its *Averaging* list sets how calm or how quick the spectrum lines are (0.3 s by default).
 - **The EQ window** (*Edit...* beside the EQ): every value with a slider, *Save as*, *Rename*, *Delete*,
   *Reset*.
 - **The bass sliders:** bass level, enhancer, width and frequency.
