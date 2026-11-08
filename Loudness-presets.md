@@ -26,7 +26,7 @@ the loudest.
 
 | Stage | What it does |
 |---|---|
-| **Leveller** | Slow automatic gain that brings each song to the target; holds during fades, breakdowns and pauses. |
+| **Leveller** | Slow automatic gain that brings each song to the target; holds during fades, breakdowns and short pauses; after 2 seconds of silence it goes to +12 dB, so the next song starts from the top and comes down as far as it needs. |
 | **Noise** | Noise reduction (off in every shipped preset): hiss, hum and rumble turned down in pauses and quiet passages, in 4 bands with adjustable splits (or 1); music above its threshold passes untouched. |
 | **Compressor** | Wide-band, soft knee, threshold relative to the target: evens out the loud parts. |
 | **MB Compressor** | Multiband (1-7 bands): each band compared with its own recent level. |
