@@ -3,6 +3,9 @@
 A loudness preset holds the target loudness and every value of every stage. Choose one per deck in the main window;
 **Edit...** opens the loudness window with a tab per stage, a slider, value, reset button and explanation per value,
 and *Save as*, *Rename*, *Delete* and *Reset*.
+A loudness preset of your own resets to the values it was saved with: right after *Save as* nothing is bold, a later
+change is, and its reset button goes back to what was saved. Save it over itself (*Save as* with its own name) to make
+the values of that moment its reset values. The same holds for an EQ of your own.
 
 ![The loudness window](https://raw.githubusercontent.com/hghaken/DJAP/main/docs/images/preset.jpg)
 
