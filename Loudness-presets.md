@@ -26,9 +26,9 @@ the loudest.
 
 | Stage | What it does |
 |---|---|
-| **Leveller** | Slow automatic gain that brings each song to the target; holds during fades, breakdowns and short pauses; after 2 seconds of silence it goes to +12 dB (the "After silence" setting: hold, 0 .. 15 dB), so the next song starts from the top and comes down as far as it needs. |
+| **Leveller** | Slow automatic gain that brings each song to the target; holds during fades, breakdowns and short pauses; after 2 seconds of silence it goes to +12 dB (the "After silence" setting: hold, 0 .. 15 dB), so the next song starts from the top and comes down as far as it needs. Inside its *Window* (1 dB around the target; 0 .. 3 dB) the gain rests, so it does not follow every phrase of a song. |
 | **Noise** | Noise reduction (off in every shipped preset): hiss, hum and rumble turned down in pauses and quiet passages, in 4 bands with adjustable splits (or 1); music above its threshold passes untouched. |
-| **Compressor** | Wide-band, soft knee, threshold relative to the target: evens out the loud parts. |
+| **Compressor** | Wide-band, soft knee, threshold relative to the target: evens out the loud parts. The bass does not drive it (side-chain high-pass at 150 Hz), so a kick does not pull the rest of the mix down with every beat. |
 | **MB Compressor** | Multiband (1-7 bands): each band compared with its own recent level. |
 | **Bass enhancer, exciter, de-esser, stereo width** | Optional stages that shape the sound. |
 | **Soft clipper** | Rounds off the highest peaks before the limiter (oversampled). |
@@ -41,7 +41,8 @@ value.
 ## Tips
 
 - Start with **Medium**; go to **Gentle** for background music, **Loud** or **Very Loud** for loud rooms.
-- **Pumping or breathing?** Lower the MB Compressor amount or the compressor ratio, or choose a gentler preset.
+- **Pumping or breathing?** In a preset of your own, set the compressor's *Side-chain high-pass* to 150 Hz (the shipped presets have it; a preset saved before 2026-11-12 still has 80 Hz, where the kick pulls the whole mix down). Then lower the MB Compressor amount or the compressor ratio, or choose a gentler preset.
+- **The volume drifts within a song?** Widen the leveller's *Window*.
 - **Limiter working hard all the time?** Lower the input gain, the clipper drive or the target.
 - **Hiss or hum in an old recording?** Switch on the **Noise** tab's noise reduction and raise its threshold until the
   meter panel's Noise row fills in the pauses but not while the music plays.
