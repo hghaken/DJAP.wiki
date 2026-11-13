@@ -24,7 +24,8 @@ The plug-in tells the DJ software its delay (the look-ahead, 1.5 ms by default),
   the look-ahead.
 - **Analysis** opens the analysis window for this channel: the signal chain step by step, the compressor's curve,
   loudness and gains of the last 60 s, the scope and the goniometer.
-- **Loudness** and **EQ**, each with **Edit...**: the same loudness and EQ windows as the program.
+- **Sound** with **Edit...**: the sound - a loudness preset with an EQ, as in the program - and the same Sound window,
+  whose Loudness and EQ each have an Edit button for the loudness and EQ windows. Each plug-in remembers its sound.
 - The **meter panel** (LED bars, the gain of each stage, the spectrum).
 - A click on the **spectrum** opens the big spectrum window, as in the program: the four bass sliders, the EQ's points
   and the MB Compressor band handles to drag. It changes the plug-in's own values (the project keeps them; the presets in
@@ -36,9 +37,9 @@ The plug-in tells the DJ software its delay (the look-ahead, 1.5 ms by default),
 
 ## Presets and projects
 
-- The loudness preset and EQ lists come from the program's settings file (`%APPDATA%\DJAP\DJAP.ini`); without the
-  program the plug-in has the shipped ones. Program and plug-ins share your own presets and never overwrite each
-  other's.
+- The sounds, loudness presets and EQs come from the program's settings file (`%APPDATA%\DJAP\DJAP.ini`); without the
+  program the plug-in has the shipped ones. Program and plug-ins share your own sounds and presets and never overwrite
+  each other's. The DJ software still sees the loudness preset and the EQ as two lists of the plug-in's parameters.
 - Every value is a parameter the DJ software can show and automate.
 - A project stores the values themselves, so it sounds the same on a computer without that preset. When its preset
   was changed since (in the program or another plug-in), the project follows that change when it is loaded again;

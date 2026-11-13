@@ -1,8 +1,36 @@
 # Loudness presets
 
-A loudness preset holds the target loudness and every value of every stage. Choose one per deck in the main window;
-**Edit...** opens the loudness window with a tab per stage, a slider, value, reset button and explanation per value,
-and *Save as*, *Rename*, *Delete* and *Reset*.
+## Sounds
+
+Each deck chooses a **sound** in the main window: a loudness preset and an EQ together under one name. Twelve are
+shipped, named after the provincial capitals of the Netherlands:
+
+| Sound | Loudness preset | EQ | For |
+|---|---|---|---|
+| **Leeuwarden** | DAB+ | Neutral | broadcast: wide dynamics |
+| **Den Haag** | Gentle | Warm | background music, dinner |
+| **Middelburg** | Gentle | Quiet | a low volume |
+| **Haarlem** | Light | Vocal | speech and singing in front |
+| **Maastricht** | Light | Oldies | old recordings |
+| **Assen** | Web Stream | Less mid | streaming |
+| **Utrecht** | Medium | Auto | all-round |
+| **Lelystad** | Medium | Neutral | the plain middle (the start) |
+| **Arnhem** | FM Station | Bright | the sound of FM radio |
+| **Zwolle** | Loud | Bass+ | parties |
+| **'s-Hertogenbosch** | Loud | Warm | parties, warmer |
+| **Groningen** | Very Loud | Bass+ | clubs |
+
+The deck's **Edit...** button opens the **Sound window**: the sound's loudness preset and EQ, each with its list and
+an **Edit...** button for the loudness or EQ window, and *Save as*, *Rename*, *Delete* and *Reset sound*. A change is
+heard at once on every deck playing the sound and saved at once; your own sounds are kept with your presets.
+
+![The Sound window](https://raw.githubusercontent.com/hghaken/DJAP/main/docs/images/sound.jpg)
+
+## The loudness window
+
+A loudness preset holds the target loudness and every value of every stage. In the Sound window, **Edit...** beside
+the loudness preset opens the loudness window with a tab per stage, a slider, value, reset button and explanation per
+value, and *Save as*, *Rename*, *Delete* and *Reset*.
 The **Compressor** tab also draws what its values do: the curve, the attack and release, the level and the reduction of
 the last seconds and what the side chain hears, with the deck's music behind them. The round marks can be dragged.
 The compressor's values are set in these graphs; the tab has no sliders. In the Level and curve graph the curve
