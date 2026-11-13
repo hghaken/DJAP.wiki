@@ -13,11 +13,11 @@ shipped, named after the provincial capitals of the Netherlands:
 | **Haarlem** | Light | Vocal | speech and singing in front |
 | **Maastricht** | Light | Oldies | old recordings |
 | **Assen** | Web Stream | Less mid | streaming |
-| **Utrecht** | Medium | Auto | all-round |
-| **Zwolle** | Medium | Auto | the same two: all-round |
+| **Zwolle** | Medium | Auto | all-round |
 | **Lelystad** | Medium | Neutral | the plain middle (the start) |
 | **Arnhem** | FM Station | Bright | the sound of FM radio |
-| **'s-Hertogenbosch** | Loud | Warm | parties |
+| **Utrecht** | Loud | Bass+ | parties |
+| **'s-Hertogenbosch** | Loud | Warm | parties, warmer |
 | **Groningen** | Very Loud | Bass+ | clubs |
 
 The deck's **Edit...** button opens the **Sound window**: the sound's loudness preset and EQ, each with its list and
