@@ -21,6 +21,9 @@ as level lines to drag up and down and the quiet wait as an upright line to drag
 speed each have a small graph of an example (10 dB too loud, 10 dB too soft, 3 dB too loud) with an upright line for
 the time it takes.
 
+On all three tabs every line's name in the graphs carries its value ("Threshold +2.0 LU", "Range 12.0 dB"), so you
+read the value where you drag it.
+
 ![The Leveller tab](https://raw.githubusercontent.com/hghaken/DJAP/main/docs/images/leveller.jpg)
 
 ![The MB Compressor tab](https://raw.githubusercontent.com/hghaken/DJAP/main/docs/images/mbcompressor.jpg)
