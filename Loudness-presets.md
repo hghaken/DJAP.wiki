@@ -11,6 +11,12 @@ across both, the knee the shaded band: drag a line or a mark up and down, or tur
 the graph's top line. The attack, the release and the side-chain high-pass are set in their own graphs: drag the
 mark or turn the mouse wheel over the graph. A small arrow beside each value sets it back.
 
+The **MB Compressor** tab works the same way: its bands lie over the music's spectrum - drag the splits left and
+right and each band's gain up and down, set the number of bands with - and + - and a second graph shows what the
+stage does to one band (down above, lift below, maximum lift, amount), with a dot for each band at this moment.
+
+![The MB Compressor tab](https://raw.githubusercontent.com/hghaken/DJAP/main/docs/images/mbcompressor.jpg)
+
 ![The Compressor tab](https://raw.githubusercontent.com/hghaken/DJAP/main/docs/images/compressor.jpg)
 
 A loudness preset of your own resets to the values it was saved with: right after *Save as* nothing is bold, a later
