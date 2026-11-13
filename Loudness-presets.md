@@ -21,10 +21,18 @@ as level lines to drag up and down and the quiet wait as an upright line to drag
 speed each have a small graph of an example (10 dB too loud, 10 dB too soft, 3 dB too loud) with an upright line for
 the time it takes.
 
-On all three tabs every line's name in the graphs carries its value ("Threshold +2.0 LU", "Range 12.0 dB"), so you
+The **Noise** tab too: its bands lie over the music's spectrum, each with its level at this moment as a thick line
+against the threshold's level line - drag the threshold up or down and the splits left or right, set 4 bands or 1
+with - and +. A curve shows the gain a band gets against its level (the threshold, the depth as its floor, the ratio
+as its slope), and two small graphs the attack (a band opening when the music comes back) and the hold and release
+(the music stops).
+
+On all four tabs every line's name in the graphs carries its value ("Threshold +2.0 LU", "Range 12.0 dB"), so you
 read the value where you drag it.
 
 ![The Leveller tab](https://raw.githubusercontent.com/hghaken/DJAP/main/docs/images/leveller.jpg)
+
+![The Noise tab](https://raw.githubusercontent.com/hghaken/DJAP/main/docs/images/noise.jpg)
 
 ![The MB Compressor tab](https://raw.githubusercontent.com/hghaken/DJAP/main/docs/images/mbcompressor.jpg)
 
@@ -75,4 +83,5 @@ value.
 - **The volume drifts within a song?** Widen the leveller's *Window*.
 - **Limiter working hard all the time?** Lower the input gain, the clipper drive or the target.
 - **Hiss or hum in an old recording?** Switch on the **Noise** tab's noise reduction and raise its threshold until the
-  meter panel's Noise row fills in the pauses but not while the music plays.
+  bands fall under its line in the pauses but not while the music plays (or the meter panel's Noise row fills in the
+  pauses only).
