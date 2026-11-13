@@ -14,10 +14,10 @@ shipped, named after the provincial capitals of the Netherlands:
 | **Maastricht** | Light | Oldies | old recordings |
 | **Assen** | Web Stream | Less mid | streaming |
 | **Utrecht** | Medium | Auto | all-round |
+| **Zwolle** | Medium | Auto | the same two: all-round |
 | **Lelystad** | Medium | Neutral | the plain middle (the start) |
 | **Arnhem** | FM Station | Bright | the sound of FM radio |
-| **Zwolle** | Loud | Bass+ | parties |
-| **'s-Hertogenbosch** | Loud | Warm | parties, warmer |
+| **'s-Hertogenbosch** | Loud | Warm | parties |
 | **Groningen** | Very Loud | Bass+ | clubs |
 
 The deck's **Edit...** button opens the **Sound window**: the sound's loudness preset and EQ, each with its list and
