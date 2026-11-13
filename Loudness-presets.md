@@ -5,6 +5,8 @@ A loudness preset holds the target loudness and every value of every stage. Choo
 and *Save as*, *Rename*, *Delete* and *Reset*.
 The **Compressor** tab also draws what its values do: the curve, the attack and release, the level and the reduction of
 the last seconds and what the side chain hears, with the deck's music behind them. The round marks can be dragged.
+The attack and the release are set in their graphs alone: drag the mark or turn the mouse wheel over the graph; the
+small arrow in the graph's corner sets the value back.
 
 ![The Compressor tab](https://raw.githubusercontent.com/hghaken/DJAP/main/docs/images/compressor.jpg)
 
