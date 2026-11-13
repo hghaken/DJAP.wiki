@@ -5,11 +5,11 @@ A loudness preset holds the target loudness and every value of every stage. Choo
 and *Save as*, *Rename*, *Delete* and *Reset*.
 The **Compressor** tab also draws what its values do: the curve, the attack and release, the level and the reduction of
 the last seconds and what the side chain hears, with the deck's music behind them. The round marks can be dragged.
-The compressor's values are set in these graphs; the tab has no sliders. The threshold, the ratio and the make-up
-are the three dashed lines of the curve and the knee is the shaded band: drag a line or the band's mark, or turn the
-mouse wheel over its line in the curve's legend. The attack, the release and the side-chain high-pass are set in
-their own graphs: drag the mark or turn the mouse wheel over the graph. A small arrow beside each value sets it
-back.
+The compressor's values are set in these graphs; the tab has no sliders. In the Level and curve graph the curve
+lies over the music's level of the last seconds, and the threshold, the ratio and the make-up are dashed lines
+across both, the knee the shaded band: drag a line or a mark up and down, or turn the mouse wheel over its name in
+the graph's top line. The attack, the release and the side-chain high-pass are set in their own graphs: drag the
+mark or turn the mouse wheel over the graph. A small arrow beside each value sets it back.
 
 ![The Compressor tab](https://raw.githubusercontent.com/hghaken/DJAP/main/docs/images/compressor.jpg)
 
