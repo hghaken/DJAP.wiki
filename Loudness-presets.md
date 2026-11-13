@@ -15,6 +15,14 @@ The **MB Compressor** tab works the same way: its bands lie over the music's spe
 right and each band's gain up and down, set the number of bands with - and + - and a second graph shows what the
 stage does to one band (down above, lift below, maximum lift, amount), with a dot for each band at this moment.
 
+The **Leveller** tab too: its first graph shows the last 30 seconds - the music as it would come out without the
+leveller, the leveller's gain and the level that comes out - with the range, the window, hold below and after silence
+as level lines to drag up and down and the quiet wait as an upright line to drag left and right. Attack, release and
+speed each have a small graph of an example (10 dB too loud, 10 dB too soft, 3 dB too loud) with an upright line for
+the time it takes.
+
+![The Leveller tab](https://raw.githubusercontent.com/hghaken/DJAP/main/docs/images/leveller.jpg)
+
 ![The MB Compressor tab](https://raw.githubusercontent.com/hghaken/DJAP/main/docs/images/mbcompressor.jpg)
 
 ![The Compressor tab](https://raw.githubusercontent.com/hghaken/DJAP/main/docs/images/compressor.jpg)
