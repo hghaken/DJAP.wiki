@@ -26,7 +26,8 @@ leveller keeps the loudness on target, so an EQ changes the balance, not the vol
   there too. Its *Averaging* list sets how calm or how quick the spectrum lines are (0.3 s by default).
 - **The EQ window** (in the Sound window - a deck's *Edit...* in the main window - *Edit...* beside the EQ): *Save as*,
   *Rename*, *Delete*, *Reset*, a tab per part. The **Tone** tab is the EQ curve over the music's spectrum with a point
-  per section: drag it left or right for its frequency, up or down for its gain. The **Auto tone** tab shows its
+  per section: drag it left or right for its frequency, up or down for its gain - or drag one of its dashed lines,
+  the upright one for the frequency alone, the level one for the gain alone. Each point's name shows its values. The **Auto tone** tab shows its
   corrections over the last minute with the maximum, the amount as a slope with the four sections where they are now,
   and the time - drag the marks. Sub bass and Contour have a slider. Which EQ a deck plays is part of its sound (see
   [Loudness presets](Loudness-presets)).
