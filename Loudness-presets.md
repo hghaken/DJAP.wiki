@@ -30,7 +30,8 @@ heard at once on every deck playing the sound and saved at once; your own sounds
 
 A loudness preset holds the target loudness and every value of every stage. In the Sound window, **Edit...** beside
 the loudness preset opens the loudness window with a tab per stage, a slider, value, reset button and explanation per
-value, and *Save as*, *Rename*, *Delete* and *Reset*.
+value, and *Save as*, *Rename*, *Delete* and *Reset*. A tab in orange holds values that differ from their reset values
+(the EQ window's tabs too).
 The **Compressor** tab also draws what its values do: the curve, the attack and release, the level and the reduction of
 the last seconds and what the side chain hears, with the deck's music behind them. The round marks can be dragged.
 The compressor's values are set in these graphs; the tab has no sliders. In the Level and curve graph the curve
