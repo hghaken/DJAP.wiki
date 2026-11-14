@@ -34,8 +34,8 @@ Right-click the icon or the main window for *Setup...*, *Health...*, *About DJAP
 
 ## Updates
 
-With the daily check on (the default), DJAP asks GitHub once a day whether a newer version exists and tells you.
-Nothing is downloaded until you click **Install update** in the About window; DJAP then checks the download against
+With the daily check on (the default), DJAP asks GitHub once a day whether a newer version exists and tells you - the
+main window's title bar then says "update 0.1.382 available", for example. Nothing is downloaded until you click **Install update** in the About window; DJAP then checks the download against
 GitHub's checksum, installs it and starts again with your settings. The plug-in shows new versions too, and opens the
 download page.
 
