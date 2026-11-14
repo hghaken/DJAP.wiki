@@ -32,17 +32,20 @@ The plug-in tells the DJ software its delay (the look-ahead, 1.5 ms by default),
   the lists stay as they are).
 - **Right-click** anywhere on the window: **Setup...** (look-ahead, oversampling, **Mono**, **Deck 1 and deck 2 keep the same
   settings** - deck 1 leads, a change in either plug-in sets both, Bypass stays each deck's own - Show tooltips and the
-  update check - the last two shared with the program) and **About DJAP...** (version, licences, update check). The DJ software
+  update check - the plug-in's own) and **About DJAP...** (version, licences, update check). The DJ software
   chooses the plug-in's audio devices.
 
 ## Presets and projects
 
-- The sounds, loudness presets and EQs come from the program's settings file (`%APPDATA%\DJAP\DJAP.ini`); without the
-  program the plug-in has the shipped ones. Program and plug-ins share your own sounds and presets and never overwrite
-  each other's. The DJ software still sees the loudness preset and the EQ as two lists of the plug-in's parameters.
+- **The plug-in's settings are its own** (from 0.1.390 on): its sounds, loudness presets and EQs, its choices,
+  window places, tooltips and update check are in `%APPDATA%\DJAP\DJAP-Plugin.ini`, apart from the program's
+  `DJAP.ini` - a change in the one never changes the other. The first time it loads, that file starts as a copy of the
+  program's settings, so the sounds and presets you made before are in both. Deck 1 and deck 2 share the plug-in's
+  file and never overwrite each other's presets. The DJ software still sees the loudness preset and the EQ as two lists
+  of the plug-in's parameters.
 - Every value is a parameter the DJ software can show and automate.
 - A project stores the values themselves, so it sounds the same on a computer without that preset. When its preset
-  was changed since (in the program or another plug-in), the project follows that change when it is loaded again;
+  was changed since (in another plug-in), the project follows that change when it is loaded again;
   while the preset is unchanged, what was changed in the project itself (a bass slider, automation) stays. A set
   saved with a version before 0.1.253 takes its preset's values once when it is opened.
 - Each plug-in remembers its own loudness preset, EQ, look-ahead, oversampling and Mono (the first one open,
