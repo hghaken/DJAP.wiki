@@ -52,7 +52,7 @@ the time it takes.
 
 The **Noise** tab too: its bands lie over the music's spectrum, each with its level at this moment as a thick line
 against the threshold's level line - drag the threshold up or down and the splits left or right, set 4 bands or 1
-with - and +. A curve shows the gain a band gets against its level (the threshold, the depth as its floor, the ratio
+with the 1 | 4 toggle. A curve shows the gain a band gets against its level (the threshold, the depth as its floor, the ratio
 as its slope), and two small graphs the attack (a band opening when the music comes back) and the hold and release
 (the music stops).
 
