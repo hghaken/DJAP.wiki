@@ -56,7 +56,13 @@ with - and +. A curve shows the gain a band gets against its level (the threshol
 as its slope), and two small graphs the attack (a band opening when the music comes back) and the hold and release
 (the music stops).
 
-On all four tabs every line's name in the graphs carries its value ("Threshold +2.0 LU", "Range 12.0 dB"), so you
+The **De-esser**, **Stereo width** and **Limiter** tabs too. The De-esser shows the highs of the last 4 seconds
+against its threshold (drag it), a reduction curve with its maximum and the frequency over the spectrum with the shelf
+it turns down. Stereo width shows the width over the frequency - drag the width, the bass width and the split - with
+a stereo picture and the side / mid and correlation of the last minute. The Limiter shows the peaks of the last 4
+seconds with the ceiling (drag it; what it cut is orange), the release and peaks in -> out.
+
+On all these tabs every line's name in the graphs carries its value ("Threshold +2.0 LU", "Range 12.0 dB"), so you
 read the value where you drag it.
 
 ![The Leveller tab](https://raw.githubusercontent.com/hghaken/DJAP/main/docs/images/leveller.jpg)
@@ -64,6 +70,12 @@ read the value where you drag it.
 ![The Noise tab](https://raw.githubusercontent.com/hghaken/DJAP/main/docs/images/noise.jpg)
 
 ![The MB Compressor tab](https://raw.githubusercontent.com/hghaken/DJAP/main/docs/images/mbcompressor.jpg)
+
+![The De-esser tab](https://raw.githubusercontent.com/hghaken/DJAP/main/docs/images/deesser.jpg)
+
+![The Stereo width tab](https://raw.githubusercontent.com/hghaken/DJAP/main/docs/images/width.jpg)
+
+![The Limiter tab](https://raw.githubusercontent.com/hghaken/DJAP/main/docs/images/limiter.jpg)
 
 ![The Compressor tab](https://raw.githubusercontent.com/hghaken/DJAP/main/docs/images/compressor.jpg)
 

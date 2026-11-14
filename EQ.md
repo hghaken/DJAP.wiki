@@ -24,9 +24,16 @@ leveller keeps the loudness on target, so an EQ changes the balance, not the vol
 - **The spectrum window** (click the spectrum in the main window): the EQ as a curve with a point per tone
   section - drag a point to change its frequency and gain, double-click to reset. The MB Compressor bands can be dragged
   there too. Its *Averaging* list sets how calm or how quick the spectrum lines are (0.3 s by default).
-- **The EQ window** (in the Sound window - a deck's *Edit...* in the main window - *Edit...* beside the EQ): every
-  value with a slider, *Save as*, *Rename*, *Delete*, *Reset*. Which EQ a deck plays is part of its sound (see
+- **The EQ window** (in the Sound window - a deck's *Edit...* in the main window - *Edit...* beside the EQ): *Save as*,
+  *Rename*, *Delete*, *Reset*, a tab per part. The **Tone** tab is the EQ curve over the music's spectrum with a point
+  per section: drag it left or right for its frequency, up or down for its gain. The **Auto tone** tab shows its
+  corrections over the last minute with the maximum, the amount as a slope with the four sections where they are now,
+  and the time - drag the marks. Sub bass and Contour have a slider. Which EQ a deck plays is part of its sound (see
   [Loudness presets](Loudness-presets)).
+
+![The Tone tab](https://raw.githubusercontent.com/hghaken/DJAP/main/docs/images/colour.jpg)
+
+![The Auto tone tab](https://raw.githubusercontent.com/hghaken/DJAP/main/docs/images/autotone.jpg)
 - **The bass sliders:** bass level, enhancer, width and frequency.
 
 Changes are heard at once and saved.
