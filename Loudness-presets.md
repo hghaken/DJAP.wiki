@@ -3,22 +3,25 @@
 ## Sounds
 
 Each deck chooses a **sound** in the main window: a loudness preset and an EQ together under one name. Twelve are
-shipped, named after the provincial capitals of the Netherlands:
+shipped, named after the provincial capitals of the Netherlands. The output is the loudness preset's target; the EQ
+changes the tone, not the loudness:
 
-| Sound | Loudness preset | EQ | For |
-|---|---|---|---|
-| **Leeuwarden** | DAB+ | Neutral | broadcast: wide dynamics |
-| **Den Haag** | Gentle | Warm | background music, dinner |
-| **Middelburg** | Gentle | Quiet | a low volume |
-| **Haarlem** | Light | Vocal | speech and singing in front |
-| **Maastricht** | Light | Oldies | old recordings |
-| **Assen** | Web Stream | Less mid | streaming |
-| **Zwolle** | Medium | Auto | all-round |
-| **Lelystad** | Medium | Neutral | the plain middle (the start) |
-| **Arnhem** | FM Station | Bright | the sound of FM radio |
-| **Utrecht** | Loud | Bass+ | parties |
-| **'s-Hertogenbosch** | Loud | Warm | parties, warmer |
-| **Groningen** | Very Loud | Bass+ | clubs |
+| Sound | Loudness preset | EQ | Output | For |
+|---|---|---|---|---|
+| **Leeuwarden** | DAB+ | Neutral | -23 LUFS | broadcast: wide dynamics, each song's own tone |
+| **Den Haag** | Gentle | Warm | -18 LUFS | background music, dinner: calm, fuller and softer |
+| **Middelburg** | Gentle | Quiet | -18 LUFS | music played softly: bass and highs added (too much at a normal volume) |
+| **Haarlem** | Light | Vocal | -16 LUFS | speech and singing in front |
+| **Maastricht** | Light | Oldies | -16 LUFS | old recordings of the 60s and 70s |
+| **Assen** | Web Stream | Less mid | -16 LUFS | a stream or MP3 / AAC: no clipping, ceiling -2 dBTP |
+| **Zwolle** | Medium | Auto | -14 LUFS | all-round: each song's tone evened out |
+| **Lelystad** | Medium | Neutral | -14 LUFS | the plain middle (a new deck's sound) |
+| **Arnhem** | FM Station | Bright | about -13 LUFS | the sound of FM radio |
+| **Utrecht** | Loud | Bass+ | -12 LUFS | parties: dense, punchy, more bass |
+| **'s-Hertogenbosch** | Loud | Warm | -12 LUFS | parties, warmer |
+| **Groningen** | Very Loud | Bass+ | -10 LUFS | clubs: very dense, more bass |
+
+For a mix from deck to deck, give both decks sounds of the same output: Zwolle to Groningen jumps 4 dB.
 
 The deck's **Edit...** button opens the **Sound window**: the sound's loudness preset and EQ, each with its list and
 an **Edit...** button for the loudness or EQ window, and *Save as*, *Rename*, *Delete* and *Reset sound*. A change is
