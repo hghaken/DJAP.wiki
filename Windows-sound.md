@@ -14,9 +14,9 @@ at the same loudness. It takes the sound from a **virtual audio cable** and send
    device and as **Output** your speakers or headphones.
 4. **Start audio.**
 
-With one channel, DJAP's output follows the Windows volume and mute (the volume keys and the taskbar slider) by
-default, after the processing - otherwise the volume keys would turn the cable down and the leveller would turn it
-back up.
+With one channel, DJAP follows the Windows volume and mute (the volume keys and the taskbar slider) by default: the
+volume moves DJAP's Volume faders, the mute silences the output - otherwise the volume keys would turn the cable down
+and the leveller would turn it back up.
 
 ## With an ASIO interface as the output
 

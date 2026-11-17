@@ -23,8 +23,8 @@ the mixer through an ASIO® interface (see [[DJ set-up]]).
 No. DJAP is free and open source (GPL-3.0-or-later): use it, share it, change it.
 
 **Can DJAP play mono, for a mono sound system?**
-Yes: tick **Mono** in the Setup window (the program: both decks; the plug-in: right-click, Setup). Left and right are
-mixed and both outputs carry the same sound; the loudness stays on target. Off (stereo) by default.
+Yes: tick **Mono** under the Volume faders of a deck (each deck has its own; in the plug-in's window too). Left and
+right are mixed and both outputs carry the same sound; the loudness stays on target. Off (stereo) by default.
 
 **Who made it?**
 Written with the AI assistant Claude (Anthropic), implemented from public standards and papers (the sources are in

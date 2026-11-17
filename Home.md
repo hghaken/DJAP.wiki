@@ -16,7 +16,8 @@ on every deck to the same loudness, with only 1.5 ms of delay.
   soft clipper and a look-ahead true-peak limiter - every value adjustable, each with a short explanation.
 - **Eight loudness presets**, from DAB+ (-23 LUFS) and Gentle (-18) to Very Loud (-10), and your own.
 - **An EQ per deck:** bass, low-mid, presence, treble, auto tone, sub bass and contour. The loudness stays the same.
-- **A volume fader per channel:** L and R per deck, from 0 dB down to off after the limiter, linked or each on its own.
+- **A volume fader per channel:** L and R per deck, from 0 dB down to off after the limiter, linked or each on its own;
+  the Windows volume keys can move them. A Mono box per deck.
 - **Low latency:** only the limiter's look-ahead adds delay (1.5 ms by default).
 - **ASIO®, WASAPI, DirectSound or MME**, with latency and real-time health in view.
 - **A plug-in for DJ software:** one deck per plug-in, the same sound and presets.

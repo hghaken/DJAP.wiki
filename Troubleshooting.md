@@ -7,7 +7,7 @@
 | **A device shows "(not found)"** | The saved device is not connected, or it was chosen under another API. Choose it again. |
 | **The sound stops when a Bluetooth headset goes away** | Choose a **Fallback output** in the Setup window (WASAPI, DirectSound, MME): DJAP first tries the headset again (*Try again for*, 5 minutes by default), then plays on the fallback, and goes back when the headset returns. |
 | **Dropouts, crackles** | Look at the Health window: late periods? Raise the buffer size, close heavy programs, set Windows' power plan to high performance, use fewer MB Compressor bands. |
-| **The volume keys do nothing** | Switch on "The outputs follow the Windows volume" in the Setup window. |
+| **The volume keys do nothing** | Switch on "The outputs follow the Windows volume" in the Setup window: the keys then move the Volume faders. |
 | **The sound pumps or breathes** | In a loudness preset of your own, set the compressor's *Side-chain high-pass* to 150 Hz (the shipped presets have it). Then lower the MB Compressor amount or the compressor ratio, lengthen their release, or choose a gentler loudness preset. |
 | **The volume drifts up and down within a song** | Widen the leveller's *Window* (Leveller tab): inside it the gain rests. |
 | **A soft intro takes too long to come up** | Shorten *Quiet wait* and *Release* on the Leveller tab. |
