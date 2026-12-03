@@ -21,13 +21,13 @@ The plug-in tells the DJ software its delay (the look-ahead, 1.5 ms by default),
 
 - **DJAP** and the version (a newer version is named there; right-click for About DJAP), **Analysis** and **Bypass**.
 - **Bypass Off** (green): the channel is processed; **Bypass On** (red): the input goes out unchanged, delayed by
-  the look-ahead.
+  the look-ahead. The processing runs on unheard, so switching back is seamless; the analysis window shows it grey.
 - **Analysis** opens the analysis window for this channel: the signal chain step by step, the compressor's curve,
   loudness and gains of the last 60 s, the scope and the goniometer.
 - **Sound** with **Edit...**: the sound - a loudness preset with an EQ, as in the program - and the same Sound window,
   whose Loudness and EQ each have an Edit button for the loudness and EQ windows. Each plug-in remembers its sound.
-- The **meter panel** (LED bars, the L and R volume faders with their Link box and **Mono** - this plug-in's own,
-  remembered for it -, the gain of each stage, the spectrum).
+- The **meter panel** (LED bars, the L and R volume faders with their Link box - linked, one fader for both - and
+  **Mono**, this plug-in's own and remembered for it; the gain of each stage, the spectrum).
 - A click on the **spectrum** opens the big spectrum window, as in the program: the four bass sliders, the EQ's points
   and the MB Compressor band handles to drag. It changes the plug-in's own values (the project keeps them; the presets in
   the lists stay as they are).
