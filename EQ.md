@@ -19,13 +19,20 @@ leveller keeps the loudness on target, so an EQ changes the balance, not the vol
 | **Auto** | auto tone 100 % | Each song pulled towards a well-balanced production. |
 | **Quiet** | contour 60 % | Listening at a low volume: deep bass and highs added. |
 
-## As many EQ bands as MB Compressor bands
+## How many EQ points: Bands
 
-The EQ has four points - bass, low-mid, presence and treble - and one more for each band of the deck's MB Compressor
-over four: with **5 bands** in the loudness preset the **mid** (1 kHz) comes in, with **6** the **low** (180 Hz) too,
-with **7** the **high** (5 kHz) too. Each is set like the four. With fewer bands such a point is hidden and silent but
-keeps its values, and comes back as it was. The four stay where they are, so the shipped EQs sound the same with every
-loudness preset.
+The EQ always has four points - bass, low-mid, presence and treble - and its **Bands** (in the EQ window's Tone tab,
+behind the title) says how many more:
+
+- **MB** (the default): one more for each band of the deck's MB Compressor over four - with **5 bands** in the
+  loudness preset the **mid** (1 kHz) comes in, with **6** the **low** (180 Hz) too, with **7** the **high** (5 kHz)
+  too.
+- **4 to 10**: a count of the EQ's own, whatever the loudness preset has - 5 the mid, 6 the low, 7 the high, **8** the
+  **air** (12 kHz), **9** the **body** (600 Hz), **10** the **upper-mid** (1.8 kHz).
+
+Each point is set like the four. One the count leaves out is hidden and silent but keeps its values, and comes back as
+it was. The four stay where they are, so the shipped EQs - and every EQ saved before Bands existed, which reads as
+MB - sound the same. More points add no delay.
 
 ## Changing an EQ
 

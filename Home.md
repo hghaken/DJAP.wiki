@@ -15,7 +15,8 @@ on every deck to the same loudness, with only 1.5 ms of delay.
 - **The chain per deck:** leveller, noise reduction, compressor, MB Compressor, bass enhancer, exciter, de-esser, stereo width,
   soft clipper and a look-ahead true-peak limiter - every value adjustable, each with a short explanation.
 - **Eight loudness presets**, from DAB+ (-23 LUFS) and Gentle (-18) to Very Loud (-10), and your own.
-- **An EQ per deck:** bass, low-mid, presence, treble, auto tone, sub bass and contour. The loudness stays the same.
+- **An EQ per deck:** bass, low-mid, presence, treble and up to six more bells (ten points), auto tone, sub bass and
+  contour. The loudness stays the same.
 - **A volume fader per channel:** L and R per deck, from 0 dB down to off after the limiter, linked (one fader for
   both) or each on its own;
   the Windows volume keys can move them. A Mono box per deck.
