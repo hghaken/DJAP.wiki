@@ -30,6 +30,9 @@ behind the title) says how many more:
 - **4 to 10**: a count of the EQ's own, whatever the loudness preset has - 5 the mid, 6 the low, 7 the high, **8** the
   **air** (12 kHz), **9** the **body** (600 Hz), **10** the **upper-mid** (1.8 kHz).
 
+The **-** and **+** beside the count (or the mouse wheel over it) give one point less or more; the count the MB
+Compressor gives is MB again.
+
 Each point is set like the four. One the count leaves out is hidden and silent but keeps its values, and comes back as
 it was. The four stay where they are, so the shipped EQs - and every EQ saved before Bands existed, which reads as
 MB - sound the same. More points add no delay.
