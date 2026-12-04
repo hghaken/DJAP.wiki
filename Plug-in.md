@@ -33,8 +33,10 @@ The plug-in tells the DJ software its delay (the look-ahead, 1.5 ms by default),
   the lists stay as they are).
 - **Right-click** anywhere on the window: **Setup...** (look-ahead, oversampling, **Deck 1 and deck 2 keep the same
   settings** - deck 1 leads, a change in either plug-in sets both, Bypass stays each deck's own - Show tooltips and the
-  update check - the plug-in's own) and **About DJAP...** (version, licences, update check). The DJ software
-  chooses the plug-in's audio devices.
+  update check - the plug-in's own - and **Factory reset...**: the plug-in's loudness presets, EQs and sounds back as
+  shipped and your own deleted, for every DJAP plug-in open in the DJ software, after a question that names them; a
+  copy of the plug-in's settings file as it was is kept beside it, and the program's settings are not touched) and
+  **About DJAP...** (version, licences, update check). The DJ software chooses the plug-in's audio devices.
 
 ## Presets and projects
 

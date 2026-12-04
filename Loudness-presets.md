@@ -32,7 +32,8 @@ heard at once on every deck playing the sound and saved at once; your own sounds
 **Factory reset.** The Setup window's **Factory reset...** puts every loudness preset, EQ and sound back as shipped
 and deletes your own; a deck on one of your own sounds goes to Lelystad. DJAP asks first, naming what will be deleted,
 and keeps a copy of the settings file as it was (`DJAP-before-factory-reset.ini`, beside it). The audio settings, the
-Volume faders, Mono and Bypass stay; the plug-in keeps its own settings.
+Volume faders, Mono and Bypass stay; the plug-in keeps its own settings - its Setup window has the same button for
+them.
 
 ## The loudness window
 
