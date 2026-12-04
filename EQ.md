@@ -16,7 +16,7 @@ leveller keeps the loudness on target, so an EQ changes the balance, not the vol
 | **Bright** | presence +2, treble +3 dB | Clearer and more open for dull recordings. |
 | **Vocal** | bass -1, low-mid -2, presence +2.5 dB | Voices forward: speech, vocals, karaoke. |
 | **Oldies** | auto tone 70 %, sub bass 20 %, bass +1, treble +1 dB | Thin, flat old recordings of the 60s and 70s. |
-| **Auto** | auto tone 100 % | Each song pulled towards a well-balanced production. |
+| **Auto** | auto tone 100 % | Each song pulled towards a well-balanced production, at every EQ point in use. |
 | **Quiet** | contour 60 % | Listening at a low volume: deep bass and highs added. |
 
 ## How many EQ points: Bands
@@ -43,8 +43,11 @@ MB - sound the same. More points add no delay.
   *Rename*, *Delete*, *Reset*, a tab per part. The **Tone** tab is the EQ curve over the music's spectrum with a point
   per section: drag it left or right for its frequency, up or down for its gain - or drag one of its dashed lines,
   the upright one for the frequency alone, the level one for the gain alone. Each point's name shows its values. The **Auto tone** tab shows its
-  corrections over the last minute with the maximum, the amount as a slope with the four sections where they are now,
-  and the time - drag the marks. Sub bass and Contour have a slider. Which EQ a deck plays is part of its sound (see
+  corrections over the last minute with the maximum, the amount as a slope with the EQ points in use where they are
+  now, and the time - drag the marks. The auto tone measures each song at ten frequencies (60 Hz to 16 kHz) and
+  corrects every point in use at its own frequency, up to the maximum (treble and air half as much); neighbouring
+  points share the correction where they overlap, so the song gets about what one point alone would give there. Sub
+  bass and Contour have a slider. Which EQ a deck plays is part of its sound (see
   [Loudness presets](Loudness-presets)).
 
 ![The Tone tab](https://raw.githubusercontent.com/hghaken/DJAP/main/docs/images/colour.jpg)
