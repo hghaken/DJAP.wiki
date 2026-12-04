@@ -19,6 +19,14 @@ leveller keeps the loudness on target, so an EQ changes the balance, not the vol
 | **Auto** | auto tone 100 % | Each song pulled towards a well-balanced production. |
 | **Quiet** | contour 60 % | Listening at a low volume: deep bass and highs added. |
 
+## As many EQ bands as MB Compressor bands
+
+The EQ has four points - bass, low-mid, presence and treble - and one more for each band of the deck's MB Compressor
+over four: with **5 bands** in the loudness preset the **mid** (1 kHz) comes in, with **6** the **low** (180 Hz) too,
+with **7** the **high** (5 kHz) too. Each is set like the four. With fewer bands such a point is hidden and silent but
+keeps its values, and comes back as it was. The four stay where they are, so the shipped EQs sound the same with every
+loudness preset.
+
 ## Changing an EQ
 
 - **The spectrum window** (click the spectrum in the main window): the EQ as a curve with a point per tone
