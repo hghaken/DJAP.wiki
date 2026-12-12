@@ -45,8 +45,8 @@ MB - sound the same. More points add no delay.
 - **The EQ window** (in the Sound window - a deck's *Edit...* in the main window - *Edit...* beside the EQ): *Save as*,
   *Rename*, *Delete*, *Reset*, a tab per part. The **Tone** tab is the EQ curve over the music's spectrum with a point
   per section: drag it left or right for its frequency, up or down for its gain - or drag one of its dashed lines,
-  the upright one for the frequency alone, the level one for the gain alone. Each point's name shows its values. The **Auto tone** tab shows its
-  corrections over the last minute with the maximum, the amount as a slope with the EQ points in use where they are
+  the upright one for the frequency alone, the level one for the gain alone. Each point's name shows its values. The **Auto tone** tab shows the
+  corrections of the EQ the deck plays over the last minute with the maximum, the amount as a slope with the EQ points in use where they are
   now, and the time - drag the marks. The auto tone measures each song at ten frequencies (60 Hz to 16 kHz) and
   corrects every point in use at its own frequency, up to the maximum (treble and air half as much); neighbouring
   points share the correction where they overlap, so the song gets about what one point alone would give there. Sub

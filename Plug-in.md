@@ -57,5 +57,5 @@ The plug-in tells the DJ software its delay (the look-ahead, 1.5 ms by default),
   shows its video on another screen. With a plug-in on two decks, their windows stand side by side in that middle
   (deck 1 left, deck 2 right), whichever you open first. Its other windows open on that screen too.
 - On Windows 11 every window of a deck has a title bar in that deck's colour with white text: deck 1 blue, deck 2
-  red - the DJ software's window around the plug-in and its Sound, loudness, EQ, spectrum and analysis windows. The
-  program DJAP does the same for deck A and deck B.
+  red - the DJ software's window around the plug-in and its Sound, loudness, EQ, spectrum and analysis windows. A third
+  or fourth plug-in leaves the DJ software's window as it is. The program DJAP does the same for deck A and deck B.
