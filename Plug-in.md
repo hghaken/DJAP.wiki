@@ -53,6 +53,6 @@ The plug-in tells the DJ software its delay (the look-ahead, 1.5 ms by default),
   saved with a version before 0.1.253 takes its preset's values once when it is opened.
 - Each plug-in remembers its own loudness preset, EQ, look-ahead, oversampling and Mono (the first one open,
   deck 1, and the second, deck 2), also in DJ software that keeps nothing of a plug-in between sessions. Its main
-  window opens in the middle of the screen of the DJ software's main window, also with several monitors and when the
-  DJ software shows its video on another screen; a second deck's
-  window opens beside the first (deck 2 on the right). Its other windows open on that screen too.
+  window opens in the middle of the DJ software's main window, also with several monitors and when the DJ software
+  shows its video on another screen. With a plug-in on two decks, their windows stand side by side in that middle
+  (deck 1 left, deck 2 right), whichever you open first. Its other windows open on that screen too.
