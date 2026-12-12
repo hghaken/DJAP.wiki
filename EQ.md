@@ -28,7 +28,7 @@ behind the title) says how many more:
   loudness preset the **mid** (1 kHz) comes in, with **6** the **low** (180 Hz) too, with **7** the **high** (5 kHz)
   too.
 - **4 to 10**: a count of the EQ's own, whatever the loudness preset has - 5 the mid, 6 the low, 7 the high, **8** the
-  **air** (12 kHz), **9** the **body** (600 Hz), **10** the **upper-mid** (1.8 kHz).
+  **air** (12 kHz), **9** the **body** (550 Hz), **10** the **upper-mid** (1.8 kHz).
 
 The **-** and **+** beside the count (or the mouse wheel over it) give one point less or more; the count the MB
 Compressor gives is MB again.
