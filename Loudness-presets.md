@@ -114,7 +114,7 @@ the loudest.
 
 | Stage | What it does |
 |---|---|
-| **Leveller** | Slow automatic gain that brings each song to the target; holds during fades, breakdowns and short pauses; after 2 seconds of silence it goes to +12 dB (the "After silence" setting: hold, 0 .. 15 dB), so the next song starts from the top and comes down as far as it needs. Inside its *Window* (1 dB around the target; 0 .. 3 dB) the gain rests, so it does not follow every phrase of a song. |
+| **Leveller** | Slow automatic gain that brings each song to the target; holds during fades, breakdowns and short pauses; after 2 seconds of silence it keeps the gain it has (the "After silence" setting: hold by default, or 0 .. 15 dB), so a new song starts as calmly as the last one ended. Inside its *Window* (1 dB around the target; 0 .. 3 dB) the gain rests, so it does not follow every phrase of a song. |
 | **Noise** | Noise reduction (off in every shipped preset): hiss, hum and rumble turned down in pauses and quiet passages, in 4 bands with adjustable splits (or 1); music above its threshold passes untouched. |
 | **Compressor** | Wide-band, soft knee, threshold relative to the target: evens out the loud parts. The bass does not drive it (side-chain high-pass at 150 Hz), so a kick does not pull the rest of the mix down with every beat. |
 | **MB Compressor** | Multiband (1-7 bands): each band compared with its own recent level. |
